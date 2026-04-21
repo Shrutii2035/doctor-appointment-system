@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<doctors>
+    <doctor>
+     <id>1</id>
+     <name>Dr. Sameer Malhotra</name>
+     <speciality>Pediatrician</speciality>
+     <email>sameer123@gmail.com</email>
+     <timing>Available : 4pm to 8pm </timing>
+     <number>8127364546</number>
+    </doctor>
+    <doctor>
+     <id>2</id>
+     <name>Dr. Neha Verma</name>
+     <speciality>Physician</speciality>
+     <email>shruti123@gmail.com</email>
+     <timing>Available : 9am to 12pm </timing>
+     <number>8127364546</number>
+    </doctor>
+    <doctor>
+     <id>3</id>
+     <name>Dr. Sneha Patil </name>
+     <speciality>Orthopedic surgeon</speciality>
+     <email>shruti123@gmail.com</email>
+     <timing>Available : 6pm to 8pm </timing>
+     <number>8127364546</number>
+    </doctor>
+</doctors>
